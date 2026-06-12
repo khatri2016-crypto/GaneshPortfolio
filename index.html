@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium developer portfolio — Sachin Khatri, Full-Stack Engineer." />
+  <meta name="theme-color" content="#0a0a14" />
+  <title>Sachin Khatri — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+
+  <!-- Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" data-magnetic>
+        <span class="logo-mark">SK</span>
+        <span class="logo-pulse"></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Work</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <span class="nav-indicator" id="navIndicator"></span>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" data-magnetic>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-glow" id="heroGlow"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal" data-reveal="fade">
+        <span class="dot-live"></span>
+        <span>Available for freelance — 2026</span>
+      </div>
+
+      <h1 class="hero-title reveal" data-reveal="slide-up">
+        <span class="text-reveal"><span>Hello, I'm</span></span>
+        <span class="text-reveal hero-name"><span data-text="Sachin Khatri">Ganesh Magar</span></span>
+      </h1>
+
+      <h2 class="hero-subtitle reveal" data-reveal="slide-up">
+        I build
+        <span class="typed" id="typed" aria-live="polite"></span>
+        <span class="caret">|</span>
+      </h2>
+
+      <p class="hero-desc reveal" data-reveal="fade">
+        Associate Software Developer crafting performant, scalable web experiences with .NET, modern JavaScript, and a relentless eye for detail.
+      </p>
+
+      <div class="hero-cta reveal" data-reveal="slide-up">
+        <a href="#projects" class="btn btn-primary" data-magnetic>
+          <span>View My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost" data-magnetic>
+          <span>Let's Talk</span>
+        </a>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">01</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">About <span class="grad">Me</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass tilt reveal" data-reveal="slide-right" data-tilt>
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">SK</div>
+          </div>
+          <h3>Sachin Khatri</h3>
+          <p class="muted">Associate Software Developer</p>
+          <div class="about-tags">
+            <span>.NET</span><span>C#</span><span>SQL</span><span>JavaScript</span>
+          </div>
+          <div class="floating-deco f1"></div>
+          <div class="floating-deco f2"></div>
+        </div>
+
+        <div class="about-text">
+          <p class="reveal" data-reveal="slide-left">
+            I'm a developer who loves building enterprise-grade systems that don't just work — they feel <em>effortless</em>. From bulk file pipelines handling 10K+ uploads to crisp UI animations, I obsess over the details that separate good software from great.
+          </p>
+          <p class="reveal" data-reveal="slide-left">
+            Currently exploring microservices, distributed systems, and the art of writing code that future-me will thank present-me for.
+          </p>
+
+          <div class="stats reveal" data-reveal="fade">
+            <div class="stat"><span class="counter" data-target="50">0</span><span class="plus">+</span><p>Projects Shipped</p></div>
+            <div class="stat"><span class="counter" data-target="4">0</span><p>Years Coding</p></div>
+            <div class="stat"><span class="counter" data-target="20">0</span><span class="plus">K+</span><p>Lines Written</p></div>
+            <div class="stat"><span class="counter" data-target="99">0</span><span class="plus">%</span><p>Coffee Powered</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">02</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">Skills & <span class="grad">Stack</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Cards -->
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="92">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>C# / .NET</h3>
+          <p class="muted">Backend, MVC, EF Core</p>
+        </article>
+
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="88">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p class="muted">ES6+, DOM, Canvas</p>
+        </article>
+
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="85">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>SQL Server</h3>
+          <p class="muted">Queries, SPs, Optimization</p>
+        </article>
+
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="80">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>HTML / CSS</h3>
+          <p class="muted">Responsive, Animations</p>
+        </article>
+
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="75">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>Microservices</h3>
+          <p class="muted">Docker, REST APIs</p>
+        </article>
+
+        <article class="skill-card glass reveal" data-reveal="scale" data-mouse>
+          <div class="ring" data-percent="82">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg"/></svg>
+            <span class="ring-val">0%</span>
+          </div>
+          <h3>Git / DevOps</h3>
+          <p class="muted">CI/CD, Versioning</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">03</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">Selected <span class="grad">Work</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <div class="filters reveal" data-reveal="fade" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="backend">Backend</button>
+        <button class="filter" data-filter="ui">UI/UX</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project glass tilt" data-category="web" data-tilt>
+          <div class="project-img" style="--c1:#7c3aed;--c2:#06b6d4;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">Web App</span>
+          </div>
+          <div class="project-body">
+            <h3>Bulk File Pipeline</h3>
+            <p>10K+ file uploads with parallel batching, progress tracking, and live validation.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+
+        <article class="project glass tilt" data-category="backend" data-tilt>
+          <div class="project-img" style="--c1:#f43f5e;--c2:#f59e0b;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">.NET</span>
+          </div>
+          <div class="project-body">
+            <h3>Microservices Suite</h3>
+            <p>Distributed .NET microservices with Docker, JWT auth, and event-driven messaging.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+
+        <article class="project glass tilt" data-category="ui" data-tilt>
+          <div class="project-img" style="--c1:#10b981;--c2:#3b82f6;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">UI</span>
+          </div>
+          <div class="project-body">
+            <h3>AG Grid Dashboard</h3>
+            <p>Enterprise data grid with custom renderers, exports, and live filtering.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+
+        <article class="project glass tilt" data-category="web" data-tilt>
+          <div class="project-img" style="--c1:#8b5cf6;--c2:#ec4899;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">SPA</span>
+          </div>
+          <div class="project-body">
+            <h3>Portfolio Engine</h3>
+            <p>Zero-dependency portfolio with canvas particles, custom cursor, and parallax.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+
+        <article class="project glass tilt" data-category="backend" data-tilt>
+          <div class="project-img" style="--c1:#06b6d4;--c2:#84cc16;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">SQL</span>
+          </div>
+          <div class="project-body">
+            <h3>SQL Optimizer</h3>
+            <p>Dynamic SP generator with safe parameterization and query plan analysis.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+
+        <article class="project glass tilt" data-category="ui" data-tilt>
+          <div class="project-img" style="--c1:#f59e0b;--c2:#ef4444;">
+            <div class="project-pattern"></div>
+            <span class="project-tag">Design</span>
+          </div>
+          <div class="project-body">
+            <h3>Design System</h3>
+            <p>Reusable component library with tokens, accessibility, and dark mode.</p>
+            <div class="project-actions">
+              <a href="#" class="chip" data-magnetic>Live Demo →</a>
+              <a href="#" class="chip ghost" data-magnetic>GitHub</a>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">04</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">Experience <span class="grad">Timeline</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline-line"><span id="timelineProgress"></span></div>
+
+        <div class="timeline-item reveal" data-reveal="slide-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="time">2025 — Present</span>
+            <h3>Associate Software Developer</h3>
+            <p class="muted">Enterprise .NET Team</p>
+            <p>Building scalable file pipelines, ag-grid dashboards, and migrating monolith to microservices.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal" data-reveal="slide-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="time">2024 — 2025</span>
+            <h3>Junior Developer</h3>
+            <p class="muted">Full-Stack Projects</p>
+            <p>Delivered MVC web apps with SQL backends, intricate validation, and polished UX.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-reveal="slide-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="time">2023 — 2024</span>
+            <h3>Software Trainee</h3>
+            <p class="muted">Bootcamp & Internship</p>
+            <p>Mastered C#, JavaScript, SQL, and modern web fundamentals through hands-on builds.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal" data-reveal="slide-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span class="time">2022 — 2023</span>
+            <h3>Self-Taught Beginnings</h3>
+            <p class="muted">Curiosity → Career</p>
+            <p>First lines of code, first deploys, first all-night debug sessions. The spark started here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">05</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">Kind <span class="grad">Words</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Items injected via JS for infinite scroll -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num reveal" data-reveal="fade">06</span>
+        <h2 class="section-title reveal" data-reveal="slide-up">Get In <span class="grad">Touch</span></h2>
+        <div class="section-line reveal" data-reveal="slide-right"></div>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm" data-reveal="scale" novalidate>
+        <div class="field">
+          <input type="text" id="name" name="name" required autocomplete="name" />
+          <label for="name">Your Name</label>
+          <span class="field-line"></span>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <input type="email" id="email" name="email" required autocomplete="email" />
+          <label for="email">Email Address</label>
+          <span class="field-line"></span>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <label for="message">Your Message</label>
+          <span class="field-line"></span>
+          <small class="error"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn" id="submitBtn" data-magnetic>
+          <span class="btn-text">Send Message</span>
+          <span class="btn-loader"></span>
+          <svg class="btn-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0,40 C300,90 600,0 1200,40 L1200,80 L0,80 Z"/></svg>
+    </div>
+    <div class="container footer-inner">
+      <p>© 2026 Sachin Khatri — Crafted with <span class="heart">♥</span> & vanilla code.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub" data-magnetic>GH</a>
+        <a href="#" aria-label="LinkedIn" data-magnetic>IN</a>
+        <a href="#" aria-label="Twitter" data-magnetic>X</a>
+        <a href="#" aria-label="Email" data-magnetic>@</a>
+      </div>
+    </div>
+    <button class="to-top" id="toTop" aria-label="Back to top" data-magnetic>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+  </footer>
+
+  <!-- Easter Egg Overlay -->
+  <div class="konami" id="konami" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
